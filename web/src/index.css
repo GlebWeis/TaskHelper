@@ -1,0 +1,254 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f4f6f8;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* ── Auth ── */
+.auth-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem;
+  max-width: 380px;
+  margin: 6rem auto;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, .08);
+}
+
+.auth-card h1 {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  gap: .5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tabs button {
+  flex: 1;
+  padding: .5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #e9ecef;
+  font-size: .9rem;
+}
+
+.tabs button.active {
+  background: #4f6ef7;
+  color: #fff;
+}
+
+/* ── Forms ── */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+}
+
+label {
+  font-size: .85rem;
+  font-weight: 600;
+  color: #555;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: .55rem .75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: .95rem;
+  font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #4f6ef7;
+  box-shadow: 0 0 0 3px rgba(79, 110, 247, .15);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 72px;
+}
+
+button[type="submit"],
+.btn {
+  padding: .6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  background: #4f6ef7;
+  color: #fff;
+  font-size: .95rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button[type="submit"]:hover,
+.btn:hover {
+  background: #3a59e0;
+}
+
+button[type="submit"]:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  background: #e53e3e;
+}
+
+.btn-danger:hover {
+  background: #c53030;
+}
+
+.error {
+  color: #e53e3e;
+  font-size: .85rem;
+}
+
+.success {
+  color: #2f855a;
+  font-size: .85rem;
+}
+
+/* ── Dashboard ── */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-header h2 {
+  font-size: 1.3rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+  margin-bottom: 1.5rem;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* ── Task table ── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem;
+}
+
+th {
+  text-align: left;
+  padding: .5rem .75rem;
+  border-bottom: 2px solid #e9ecef;
+  color: #666;
+}
+
+td {
+  padding: .55rem .75rem;
+  border-bottom: 1px solid #f1f3f5;
+}
+
+tr:hover td {
+  background: #f8f9ff;
+  cursor: pointer;
+}
+
+/* ── Status badge ── */
+.badge {
+  display: inline-block;
+  padding: .2rem .6rem;
+  border-radius: 999px;
+  font-size: .78rem;
+  font-weight: 700;
+}
+
+.badge-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.badge-processing {
+  background: #cce5ff;
+  color: #004085;
+}
+
+.badge-done {
+  background: #d4edda;
+  color: #155724;
+}
+
+.badge-failed {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* ── Task detail ── */
+.detail-grid {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: .5rem .75rem;
+  font-size: .9rem;
+}
+
+.detail-grid dt {
+  color: #666;
+  font-weight: 600;
+}
+
+.detail-grid dd {
+  word-break: break-all;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: #4f6ef7;
+  cursor: pointer;
+  font-size: .9rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.delete-mode,
+.delete-mode tr,
+.delete-mode td {
+  cursor: crosshair !important;
+}
+
+.btn-delete-active {
+  background: #744210;
+}
+
+.btn-delete-active:hover {
+  background: #5a3208;
+}
